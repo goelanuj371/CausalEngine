@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local exploratory notebooks
+notebooks/
+
+# Local real-world dataset
+data/raw/
+
+# Small temporary synthetic dataset
+data/synthetic_causal_data_small.csv
