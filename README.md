@@ -28,16 +28,10 @@ $$\tilde{Y} = Y - \hat{m}(X)$$
 
 ### 3. Treatment Effect Estimation
 
-The partially linear DML estimator recovers $\hat{\theta}$ by regressing the outcome residuals on the treatment residuals:
+The partially linear DML estimator recovers $\hat{\theta}$ by regressing the outcome residuals on the treatment residuals.
 
 $$
-\hat{\theta}
-=
-\frac{
-\sum_{i=1}^{n} \tilde{T}_i \tilde{Y}_i
-}{
-\sum_{i=1}^{n} \tilde{T}_i^2
-}
+\hat{\theta} = \frac{\sum_{i=1}^{n} \tilde{T}_i \tilde{Y}_i}{\sum_{i=1}^{n} \tilde{T}_i^2}
 $$
 
 ### 4. K-Fold Cross-Fitting
