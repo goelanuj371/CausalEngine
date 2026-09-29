@@ -27,8 +27,18 @@ $$\tilde{T} = T - \hat{e}(X)$$
 $$\tilde{Y} = Y - \hat{m}(X)$$
 
 ### 3. Treatment Effect Estimation
+
 The partially linear DML estimator recovers $\hat{\theta}$ by regressing the outcome residuals on the treatment residuals:
-$$\hat{\theta} = \frac{\sum_{i=1}^{n} \tilde{T}_i \tilde{Y}_i}{\sum_{i=1}^{n} \tilde{T}_i^2}$$
+
+$$
+\hat{\theta}
+=
+\frac{
+\sum_{i=1}^{n} \tilde{T}_i \tilde{Y}_i
+}{
+\sum_{i=1}^{n} \tilde{T}_i^2
+}
+$$
 
 ### 4. K-Fold Cross-Fitting
 To prevent overfitting bias and preserve valid asymptotic inference, nuisance models are trained via $K$-fold cross-fitting:
@@ -83,7 +93,7 @@ CausalEngine provides three built-in model configurations and supports custom `s
 | Configuration | "`model_type`" | Treatment Model | Outcome Model |
 | :--- | :--- | :--- | :--- |
 | **Linear** | `"linear"` | Logistic Regression | Linear Regression |
-| **Random Forest** | `"rf"` / `"random_forest"` | Random Forest Classifier | Random Forest Regressor |
+| **Random Forest** | `"random_forest"` | Random Forest Classifier | Random Forest Regressor |
 | **XGBoost** | `"xgboost"` | XGBoost Classifier | XGBoost Regressor |
 
 ### Statistical Inference
