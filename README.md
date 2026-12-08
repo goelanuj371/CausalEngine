@@ -138,7 +138,7 @@ CausalEngine/
 ### Installation
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/CausalEngine.git](https://github.com/YOUR_USERNAME/CausalEngine.git)
+git clone [https://github.com/goelanuj371/CausalEngine](https://github.com/goelanuj371/CausalEngine)
 cd CausalEngine
 
 # Create and activate a virtual environment (Linux / macOS)
